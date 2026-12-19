@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AnimaFelt — Biblioteca de moldes de feltro</title>
+<meta name="claude:search" content="Plataforma da biblioteca AnimaFelt: 378 moldes de feltro imprimíveis em tamanho real, organizados em 10 categorias, com busca, filtros por nível, favoritos, marcação de moldes feitos e downloads dos PDFs. Visual pastel de ateliê de feltro, com miniaturas das páginas de quiet book prontas. Também chamada de área de membros, catálogo de moldes ou biblioteca de patterns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <div class="brand">Felt<b>Profit</b></div>
+  <div class="links"><a href="#baixar" class="keep">Baixar</a><a href="#categorias">Categorias</a><a href="#biblioteca" class="keep">Biblioteca</a><a href="#como-usar">Como usar</a></div>
+</div></nav>
+
+<header class="hero">
+  <div class="blob" style="width:420px;height:420px;background:#F4B6C8;opacity:.5;right:-120px;top:-140px"></div>
+  <div class="blob" style="width:360px;height:360px;background:#C3A6E0;opacity:.4;left:-140px;bottom:-160px"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill">Moldes em tamanho real · A4 · PDF</span>
+      <h1>Seu ateliê de <span>feltro</span>, pronto para imprimir.</h1>
+      <p class="lead">378 moldes de quiet book, bichinhos, frutas, veículos, letras e datas festivas — com prévia colorida, lista de materiais e passo a passo em cada folha.</p>
+      <div class="cta"><a class="btn" href="pdf/AnimaFelt_COMPLETO.pdf" target="_blank" rel="noopener">📥 Abrir kit completo</a><a class="btn alt" href="#biblioteca">Explorar a biblioteca</a></div>
+      <div class="stats"><div><b id="s-fol">378</b><span>folhas de moldes</span></div><div><b id="s-pec">1.950</b><span>peças para cortar</span></div><div><b>10</b><span>categorias</span></div><div><b id="s-feitos">0</b><span>feitos por você</span></div></div>
+    </div>
+    <div class="collage" id="collage"></div>
+  </div>
+</header>
+
+<section id="baixar" style="padding-top:20px"><div class="wrap">
+  <div class="sec-h"><div><h2>Baixe seus arquivos</h2><p>Abra no navegador e imprima a 100% (“tamanho real”).</p></div></div>
+  <div class="dl">
+    <div class="dlc"><div class="ic" style="background:#F4B6C8">🎁</div><span class="meta">Coleção completa</span><h3>Kit Completo</h3><p>Todas as 378 folhas + guias + catálogo clicável em um só PDF (444 páginas).</p><a class="btn sm" href="pdf/AnimaFelt_COMPLETO.pdf" target="_blank" rel="noopener">Abrir PDF</a></div>
+    <div class="dlc"><div class="ic" style="background:#C3A6E0">📖</div><span class="meta">Comece por aqui</span><h3>Guia de Uso</h3><p>Capa, como imprimir, teste de escala, pontos de costura, guia de feltro e paleta de cores.</p><a class="btn sm" href="pdf/00_Capa_e_Guia_de_Uso.pdf" target="_blank" rel="noopener">Abrir PDF</a></div>
+    <div class="dlc"><div class="ic" style="background:#A8DBC0">📊</div><span class="meta">Planilha</span><h3>Catálogo (CSV)</h3><p>Lista com ID, título, categoria, nível, tempo e nº de peças de cada molde.</p><a class="btn sm" href="catalogo_moldes.csv" target="_blank" rel="noopener">Abrir CSV</a></div>
+  </div>
+</div></section>
+
+<section id="categorias"><div class="wrap">
+  <div class="sec-h"><div><h2>Categorias</h2><p>Um PDF para cada tema — ou veja os moldes na biblioteca.</p></div></div>
+  <div class="cats" id="cats"></div>
+</div></section>
+
+<section id="biblioteca" style="padding-bottom:0"><div class="wrap">
+  <div class="sec-h"><div><h2>Biblioteca de moldes</h2><p id="count">Carregando…</p></div></div>
+</div>
+<div class="toolbar"><div class="wrap">
+  <div class="search"><input id="q" type="search" placeholder="Buscar: polvo, zíper, letra G, Natal…" autocomplete="off"></div>
+  <select id="lv"><option value="">Todos os níveis</option><option>Iniciante</option><option>Fácil</option><option>Médio</option></select>
+  <select id="st"><option value="">Mostrar: todos</option><option value="fav">♥ Favoritos</option><option value="done">✓ Feitos</option><option value="todo">A fazer</option></select>
+</div></div>
+<div class="wrap">
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <div class="more"><button class="btn alt" id="more" style="display:none">Mostrar mais moldes</button></div>
+</div></section>
+
+<section id="como-usar"><div class="wrap">
+  <div class="sec-h"><div><h2>Como usar</h2><p>Do PDF ao feltro em 5 passos.</p></div></div>
+  <div class="steps">
+    <div class="step"><i>1</i><h3>Escolha</h3><p>Use a busca e os filtros. Cada molde mostra nível, tempo e quantidade de peças.</p></div>
+    <div class="step"><i>2</i><h3>Imprima a 100%</h3><p>Em A4, escolha “tamanho real” — nunca “ajustar à página”. Confira a régua de 5 cm.</p></div>
+    <div class="step"><i>3</i><h3>Recorte</h3><p>Corte pela linha contínua e transfira para o feltro com alfinetes ou giz.</p></div>
+    <div class="step"><i>4</i><h3>Monte</h3><p>Posicione sobre a base 15×15 cm seguindo a prévia colorida de cada folha.</p></div>
+    <div class="step"><i>5</i><h3>Costure</h3><p>Ponto caseado na linha tracejada; borde os detalhes na linha pontilhada rosa.</p></div>
+  </div>
+  <div class="note">⚠️ Peças pequenas (botões, olhos, contas) são risco de engasgo. Costure tudo com firmeza e use sob supervisão de um adulto. Para menores de 3 anos, prefira bordar os olhos.</div>
+</div></section>
+
+<footer>AnimaFelt · 378 moldes em tamanho real · feito com feltro e carinho 🧵</footer>
+
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<script src="app.js"></script>
+</body>
+</html>
